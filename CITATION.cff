@@ -1,18 +1,34 @@
 cff-version: 1.2.0
-message: "If you use LIMP, please cite the associated AMP-Agent manuscript and this software record."
-title: "LIMP: discriminative inverse design and scalable autoregressive antimicrobial-peptide generation"
+message: "If you use LIMP, please cite this software release and the associated AMP-Agent manuscript."
+title: "LIMP: discriminative inverse design and scalable autoregressive antimicrobial-peptide generation, including QC/MIC auxiliary-head DI"
 type: software
 license: MIT
 version: 1.0.0-rc1
 date-released: 2026-08-30
+repository-code: https://github.com/sabervan260545/LIMP
 authors:
-  - name: "LIMP contributors"
+  - given-names: Jinbo
+    family-names: Yang
+  - given-names: Chunsuo
+    family-names: Tian
+  - given-names: Xuyang
+    family-names: Liu
+  - given-names: Jiashun
+    family-names: Fu
+  - given-names: Haohao
+    family-names: Fu
+  - given-names: Wensheng
+    family-names: Cai
+  - given-names: Xueguang
+    family-names: Shao
 abstract: >-
-  LIMP is a laboratory antimicrobial-peptide design method family comprising
-  a discriminative inverse-design implementation (LIMP-DI) and a scalable
-  autoregressive generator (LIMP-AR).
+  LIMP is a computational antimicrobial-peptide design method family. This
+  repository preserves historical discriminative inverse-design and autoregressive
+  implementations and adds a separately identified frozen DI classifier guided by
+  formal-QC and MIC surrogate heads. Computational prediction and formal-QC results
+  are not experimental biological validation.
 keywords:
-  - antimicrobial peptide
-  - causal Transformer
-  - peptide generation
+  - antimicrobial peptides
   - inverse design
+  - peptide generation
+  - surrogate models

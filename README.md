@@ -83,8 +83,18 @@ See [`MODEL_CARD.md`](MODEL_CARD.md), [`docs/METHODS.md`](docs/METHODS.md) and
 
 ## Release status
 
-The code, checkpoint, evidence, manifests and MIT license are technically
-verified for an author-controlled Zenodo upload. The citation record uses the
-neutral author label `LIMP contributors`; replace it with the laboratory's
-approved author list and add the public repository URL when those details are
-available. Raw training FASTA remains withheld by design.
+The citation record lists the supplied release authors in order. The source
+code remains MIT-licensed. CC BY 4.0 is proposed for the separate data package
+pending final licensing confirmation. The DOI has not been assigned. For this
+source update, file manifests and the separate model asset identities were
+checked. The project CI and scientific workflows were not run as part of this
+local review.
+## Auxiliary DI module and separate model/data package
+
+The new `auxiliary_di/` module provides a separate TensorFlow implementation with frozen formal-QC/MIC heads. It does not replace the historical DI/AR code or change the historical AR study scope. Use the module's README and a separate Python 3.10 environment.
+
+The model weights, minimal runtime reference, generated candidates and compact evidence are distributed separately in `LIMP_auxiliary_DI_models_evidence_v2.zip`. Verify the ZIP SHA-256 against the release-provided value and extract it to a temporary directory outside this source tree. Its model files are under `auxiliary_di/artifacts/` inside the ZIP. For local execution only, copy that `artifacts/` directory into this repository's `auxiliary_di/artifacts/`. Keep the ZIP's top-level `CITATION.cff`, `LICENSE_ARTIFACTS.txt`, README and other evidence directories outside the source repository so they cannot replace root files.
+
+The Zenodo ZIP README refers to `publication_evidence/calibration/`, while the actual directory in the ZIP is `calibration/`. The code license remains MIT. CC BY 4.0 is proposed for the separate data package, pending final licensing confirmation.
+
+The historical verifier and manifest cover the historical release. Use `python auxiliary_di/verify_publication.py` for the new module source manifest. When the separately distributed artifacts are present locally, add `--artifacts auxiliary_di/artifacts` to verify their identities. Recompute the repository-wide `SHA256SUMS.txt` when assembling a new source release.

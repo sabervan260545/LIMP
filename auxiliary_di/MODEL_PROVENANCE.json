@@ -1,0 +1,39 @@
+{
+  "model_name": "LIMP-DI with frozen formal-QC and MIC surrogate heads",
+  "service_version": "1.0.0",
+  "publication_candidate": "auxiliary-di-v1",
+  "historical_frozen_run": "auxhead-mic-100k-frozen-v1",
+  "objective": {
+    "di": 1.0,
+    "formal_qc_good": 2.0,
+    "formal_mic_good": 1.0
+  },
+  "l1_included": false,
+  "geometry_head_generation_weight": 0.0,
+  "expected_di_tensor_sha256": "280ffc2b591df6f37f64476488f0db299c013bc06ccf0df14e0f999c7ea9e15d",
+  "original_di_weights_sha256": "c8aa4063651ccce6c51b2ffed5eab841f5222123eca5e6dedc29399776a08dac",
+  "original_architecture_notebook_sha256": "f3fffce90fd3ee2263aabdafbf228ad412fd330a0e3faf70a0cfea79ab6cae65",
+  "public_architecture_notebook_sha256": "51031ca59136ae1cef6401167529c39fe8fce2d609ff25ad1a9bfa5f63ece00a",
+  "original_full_calibration_sha256": "b5d80a807864676a28ea8b3c27f7386c47e13e1b40d95fda6abfff0ecb0c3876",
+  "public_calibration_projection_sha256": "57ed9bbb1ac2e9141d107b1f72adeeef0c7ba8df8e41ab05068a000347fbec71",
+  "public_length_reference_sha256": "9190ea6b3ed31406897d1fb5ef4ee2d9349c19b30c3e769808c2a471630ecdf4",
+  "calibration_rows": 100000,
+  "length_array_rows": 100000,
+  "model_weight_license": "CC-BY-4.0 per owner authorization",
+  "generated_data_license": "CC-BY-4.0 per owner authorization",
+  "approved_human_author_list": [
+    "Jinbo Yang",
+    "Chunsuo Tian",
+    "Xuyang Liu",
+    "Jiashun Fu",
+    "Haohao Fu",
+    "Wensheng Cai",
+    "Xueguang Shao"
+  ],
+  "raw_training_fasta_included": false,
+  "byte_identical_historical_offline_replay": false,
+  "reason": "projected inputs have new file hashes; unchanged original runner reuse guards deliberately retained",
+  "projected_calibration_license": "CC-BY-4.0 per owner authorization",
+  "author_markers_status": "removed at user request",
+  "author_affiliations": "not supplied"
+}
